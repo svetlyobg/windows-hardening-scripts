@@ -1,0 +1,15 @@
+# Temporary files generated during script execution
+ProcessMitigation.xml
+*.log
+*.tmp
+*.bak
+*.old
+
+# OS metadata
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
